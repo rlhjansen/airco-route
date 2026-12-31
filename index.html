@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f6f7f4">
+<title>Aircorit · Ohé en Laak → Schiedam</title>
+<meta name="description" content="Vergelijk de rit via Lierop en Helmond, bekijk de gratis mobiele airco’s en plan je ophaalstops.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23006459'/%3E%3Ctext x='4' y='24' fill='white' font-size='26'%3E%E2%9D%84%3C/text%3E%3C/svg%3E">
+<style>@font-face{font-family:DM;src:url('dm.woff2') format('woff2');font-style:normal;font-weight:400 900;font-display:swap}
+:root{color-scheme:light;--green:#00675d;--dark:#102a31;--muted:#52666b;--faint:#e2e8e5;--mint:#e1f3eb;--paper:#f6f7f4;--shadow:0 3px 8px #2c403b05,0 1px 3px #2c403b07;--radius:22px;--pad:20px;--gap:16px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--paper);scroll-padding-top:18px;scroll-padding-bottom:98px}
+body{color:var(--dark);margin:0;font:500 16px/1.45 DM,system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,p{margin:0}b,strong,h1,h2,h3,h4{font-weight:770}h1,h2,h3,h4{letter-spacing:-.037em;line-height:1.15}
+a{color:var(--green);text-underline-offset:3px}button,a,input,textarea,summary{font:inherit;touch-action:manipulation}button,a,summary{cursor:pointer}button,summary{user-select:none}button{border:none;background:none;padding:0;color:inherit}button:active,a.btn:active,summary:active{transform:scale(.977)}button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #3884ef;outline-offset:3px}
+[hidden]{display:none!important}.ic{flex-shrink:0;height:1.24em;width:1.24em;display:inline-block;vertical-align:middle}img{display:block;max-width:100%}main{width:min(1120px,100%);margin:0 auto;padding:32px 32px 22px}
+header{margin:0 0 25px}.meta,.brand,.date,h1,h1 span,.rowkey,.rowkey>span,.adhead,.adhead>div,.tags,.tags span,.setstop,.num,.btn,summary,.addrBtns,#zoom,.legend,.legend span,.mapchoice,.mapchoice span,.form a,.other a,.gbar,.gcontrols,.photo span,.dock{display:flex;align-items:center}.meta,.adhead,.rowkey,.dock,.addrBtns,.gbar{justify-content:space-between}.brand,.date{gap:7px;letter-spacing:-.015em;font-size:15px}.brand{font-weight:800;color:var(--green)}.brand i{background:var(--green);color:white;border-radius:11px;width:34px;height:34px;display:grid;place-items:center}.brand .ic{width:24px;height:24px}.date{font-weight:680;gap:6px;color:#425b60}.date .ic{color:var(--green)}
+h1{font-size:clamp(29px,4.2vw,48px);gap:.29em;letter-spacing:-.051em;margin:16px 0 7px;font-weight:810;white-space:nowrap}h1 span .ic{width:.9em;height:.9em;color:var(--green);stroke-width:2.1}.lead{color:var(--muted);font-size:16px;text-wrap:pretty}
+.columns{display:grid;grid-template-columns:1.06fr 1fr;gap:26px;align-items:start}.columns>*{min-width:0}.panel{background:white;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid #dde4de}.plan{overflow:hidden;position:sticky;top:15px}.planbody{padding:var(--pad)}.rowkey{gap:6px}.rowkey h2{font-size:21px}.rowkey>span{font-size:13px;font-weight:600;gap:5px;color:var(--muted);font-variant-numeric:tabular-nums}#extra{font-size:14px;color:var(--green);font-weight:760}
+.map{position:relative;isolation:isolate;aspect-ratio:420/314;background:#ebf0e2;user-select:none;container-type:inline-size;overflow:hidden}.base,#overlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.mapchoice,#zoom,.legend{position:absolute;background:white;font-size:13px;gap:5px;line-height:1.2;font-weight:750;border-radius:100px;box-shadow:0 2px 6px #19374024,0 0 0 1px #0f393417}
+.mapchoice{min-height:36px;color:var(--dark);box-shadow:0 2px 7px #173a3740,0 0 0 2px white;justify-content:center;transform:translateY(-50%);padding:5px 9px 5px 5px;font-size:clamp(11px,3.55cqw,17px);gap:.32em;letter-spacing:-.03em}.mapchoice:active{transform:translateY(-50%) scale(.97)}.mapchoice:after,#zoom:after{content:'';position:absolute;inset:-5px -2px}.mapchoice[aria-pressed=true]{background:var(--green);color:white}.mapchoice span{border-radius:50%;width:1.55em;height:1.55em;justify-content:center;color:white;background:var(--dark);flex-shrink:0;font-size:.95em}.mapchoice[aria-pressed=true] span{color:var(--green);background:white}.first{right:2.5%;top:68%}.second{right:2.5%;top:44.5%}.zoomed .first{right:13%;top:60%}.zoomed .second{right:13%;top:28.5%}
+#zoom{top:12px;right:12px;min-height:38px;justify-content:center;padding:8px 13px;font-weight:720;letter-spacing:-.02em}#zoom .ic{width:18px;height:18px}.legend{left:12px;bottom:12px;padding:7px 10px;gap:10px;font-size:11px;font-weight:680;background:#fffffff5}.legend span{gap:5px}.legend b{width:16px;border-top:3px solid var(--green);border-radius:2px}.legend #directleg b{border-top:2px dashed #7b8b9b;border-radius:0}
+#overlay{font-family:DM,system-ui,sans-serif}#overlay .place{font-size:12px;letter-spacing:-.02em;fill:#3e565c;font-weight:650;paint-order:stroke;stroke:#f7f9f3;stroke-linejoin:round;stroke-width:3px}#overlay .country{font-size:11px;letter-spacing:2px;fill:#687e79;font-weight:730}#overlay .end{font-size:14.5px;font-weight:820;fill:var(--dark);stroke-width:4px}#overlay .route{stroke-linecap:round;stroke-linejoin:round;fill:none}#overlay .road{font-weight:740;font-size:10px;fill:#fff}
+.choices{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:13px 0 16px}.choices button{min-width:0;display:grid;place-items:center;gap:2px;line-height:1.25;border:1px solid #d5dfda;border-radius:13px;padding:11px 1px;font-weight:780;font-size:15px;letter-spacing:-.025em}.choices button small{color:var(--muted);font-size:13px;font-weight:540;letter-spacing:-.01em}.choices button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}.choices button[aria-pressed=true] small{color:#edfffd}
+.routeinfo,.tip,.method{display:flex;align-items:flex-start;gap:10px;color:var(--muted);font-size:14px;line-height:1.4}.routeinfo>span{color:var(--green);margin-top:1px}.routeinfo .ic{width:22px;height:22px}.routeinfo strong{display:block;font-size:15px;letter-spacing:-.01em;color:var(--dark);margin-bottom:2px}.dock{background:white;gap:6px;padding:16px 0 0;margin-top:16px;border-top:1px solid var(--faint)}.dock strong{font-size:20px;letter-spacing:-.04em;font-weight:805;white-space:nowrap}.dock small{font-size:13px;color:var(--muted);display:block}.btn{justify-content:center;padding:11px 8px;min-height:47px;font-size:15px;font-weight:750;line-height:1.23;letter-spacing:-.02em;gap:7px;border-radius:13px;text-decoration:none}.btn.primary{background:var(--dark);color:white;min-height:51px;font-size:16px;padding:12px 19px;white-space:nowrap;box-shadow:0 3px 6px #0d342e15}.primary .ic{width:19px;height:19px}.method{margin-top:14px;font-size:12px;gap:6px;color:#637276}.method .ic{margin-top:1px}
+.offers>.rowkey{padding:2px 2px 0;margin-bottom:14px}.offer{margin:0 0 var(--gap);padding:14px var(--pad) 0}.offer.chosen{border-color:#a6cfc2}.adhead>div{gap:10px;letter-spacing:-.04em}.adhead h3{font-size:24px}.num{justify-content:center;font-size:16px;color:white;background:var(--dark);height:30px;width:30px;border-radius:50%;font-weight:760}.chosen .num{background:var(--green)}.setstop{position:relative;color:var(--green);gap:5px;border:1px solid #cfddd6;border-radius:100px;min-height:36px;padding:5px 11px;font-size:14px;font-weight:720;letter-spacing:-.015em}.setstop::after{content:'';position:absolute;inset:-6px -4px}.setstop[aria-pressed=true]{border-color:#e3f4ed;background:#e3f4ed}.setstop .ic{stroke-width:2.5}
+.product{display:grid;grid-template-columns:clamp(100px,10.5vw,123px) 1fr;gap:16px;align-items:stretch;margin:15px 0}.photo{border-radius:14px;background:#edf0eb;overflow:hidden;position:relative;min-height:128px}.photo img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}.photo span{position:absolute;bottom:7px;right:7px;gap:4px;background:#102a31d9;color:white;font-size:12px;border-radius:9px;padding:6px;font-weight:730}.photo .ic{height:16px;width:16px}.photo.failed:before{content:'Bekijk op Marktplaats';padding:5px;font-size:12px}.photo.failed img{display:none}
+.desc{align-self:center;line-height:1.4}.desc h4{font-size:19px;line-height:1.22;margin:6px 0 4px;letter-spacing:-.03em}.desc p{font-size:15px;color:#3a5256;line-height:1.36}.desc small{display:block;font-size:12.5px;color:#617478;margin-top:6px}.tags{gap:6px;flex-wrap:wrap;font-size:12.5px;font-weight:770}.tags span{border-radius:7px;line-height:1.2;padding:4px 8px}.price{color:#006051;background:#def4e8}.tags .good{color:#315d9c;background:#ebf3ff}.tags .bad{gap:4px;color:#963f09;background:#fff0dd}.bad .ic{width:14px;height:14px;stroke-width:2.25}
+.actions{display:grid;grid-template-columns:1fr 1.15fr;gap:9px}.market{color:white;background:var(--green)}.market .ic{width:16px;height:16px;stroke-width:2.35}.copy{color:var(--dark);border:1px solid #d5dfda}.copy .ic{height:17px;width:17px}
+summary{list-style:none;color:var(--green);font-size:14px;font-weight:700;gap:7px;padding:11px 0;min-height:47px;letter-spacing:-.01em}summary::-webkit-details-marker{display:none}summary .ic:last-child{margin-left:auto}details[open] summary .ic:last-child{transform:rotate(180deg)}.appt{margin:6px 0 0}.form{border-top:1px solid var(--faint);font-size:14px;padding:12px 0 16px;line-height:1.35}.form label{font-weight:700;display:block;margin-bottom:6px}.form input,textarea{font:inherit;font-size:16px;color:var(--dark);padding:12px;border-radius:10px;background:#fbfcfb;border:1px solid #b7c8c2;width:100%}.form p{font-size:12px;color:var(--muted)}.form a,.clear{gap:6px;min-height:46px;color:var(--green);font-weight:700}.clear{padding:6px 10px;text-decoration:underline}.clear:disabled{opacity:.55}.tip{font-size:13px;margin:0 4px var(--gap);gap:8px}.tip .ic{width:18px;height:18px;margin-top:1px;color:var(--green)}.other{padding:0 var(--pad);border-radius:16px}.other summary{font-size:15px;min-height:54px}.other>div{border-top:1px solid var(--faint);padding:12px 0 16px;font-size:14px;color:var(--muted)}.other a{gap:4px;min-height:44px;font-weight:700}.other a .ic{width:16px;height:16px}.other p{margin:5px 0}footer{margin-top:24px;color:var(--muted);font-size:12.5px;text-align:center;line-height:1.85}footer a{color:inherit}
+dialog{background:white;border:none;max-width:min(96vw,580px);width:100%;max-height:96dvh;border-radius:20px;color:var(--dark);padding:0;overscroll-behavior:contain}dialog::backdrop{background:#071722d9}body:has(dialog[open]){overflow:hidden}.gbar,.gcontrols{padding:6px 10px 6px 18px;font-size:16px;font-weight:720;gap:7px}.gbar button,.gcontrols button{min-width:44px;min-height:44px;border-radius:100px;background:#f2f5ef;display:grid;place-items:center}.gimg{background:#18272e}.gimg img{object-fit:contain;max-height:calc(94dvh - 116px);width:100%;margin:auto;touch-action:pan-y pinch-zoom;color:white}.gcontrols{justify-content:center;gap:24px;padding:8px}.gcontrols #prev .ic{transform:rotate(180deg)}#manual{padding:12px 18px;font-size:15px}#manual .gbar{padding:0 0 6px}#manual textarea{margin:10px 0 0}#toast{position:fixed;inset:auto 0 25px;z-index:6;margin:auto;width:max-content;max-width:92vw;text-align:center;text-wrap:balance;font-size:14px;line-height:1.35;background:var(--dark);color:white;font-weight:650;border-radius:14px;padding:14px 18px;box-shadow:0 5px 28px #081e2180;pointer-events:none}
+@media (max-width:1000px){:root{--pad:16px}main{padding:24px 20px}.columns{gap:18px;grid-template-columns:1fr 1.05fr}.product{gap:13px}.btn{font-size:14px}.btn.primary{padding:11px 15px;font-size:15px}.desc p{font-size:14px}.desc h4{font-size:18px}.choices button{font-size:14px}.rowkey h2{font-size:20px}.dock strong{font-size:18px}}
+@media (max-width:819px){:root{--pad:17px;--gap:14px;--radius:20px}main{width:min(100%,580px);padding:18px 14px calc(110px + env(safe-area-inset-bottom))}header{margin-bottom:17px;padding:0 3px}.brand,.date{font-size:14px}.brand i{height:29px;width:29px;border-radius:10px}.brand .ic{width:21px;height:21px}.date{font-size:13px}.meta{gap:6px}h1{font-size:clamp(21px,7.23vw,38px);margin:14px 0 7px}.lead{font-size:14px;line-height:1.4}.columns{display:block}.plan{position:static;margin-bottom:20px;overflow:visible}.map{border-radius:calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0}.planbody{padding-top:15px;padding-bottom:13px}.rowkey h2{font-size:20px}.choices{gap:6px;margin:11px 0 12px}.choices button{padding:10px 1px;min-height:59px;font-size:14px;border-radius:11px}.routeinfo{font-size:13px;gap:8px}.routeinfo strong{font-size:14px}.method{margin-top:9px;font-size:11.5px}.dock{position:fixed;inset:auto 0 0;margin:0 auto;z-index:4;padding:12px max(16px,calc((100vw - 545px)/2)) calc(12px + env(safe-area-inset-bottom));box-shadow:0 -4px 15px #172f2d10}.btn.primary{font-size:16px;padding:12px 18px;min-height:49px}.dock strong{font-size:19px}.dock small{font-size:12.5px}.offers>.rowkey{margin-bottom:11px}.offers>.rowkey>span{font-size:12px}.adhead h3{font-size:22px}.product{grid-template-columns:clamp(92px,26vw,122px) 1fr;gap:14px;margin:13px 0}.offer{padding-top:14px}.setstop{min-height:34px}.desc small{font-size:12px}.desc p{font-size:14px}.desc h4{font-size:17px}.tags{font-size:12px}.tags span{padding:4px 7px}.actions{gap:8px}.btn{min-height:46px;font-size:14px;padding:10px 5px;gap:5px}.appt{margin-top:4px}.tip{margin-bottom:16px}.legend{font-size:10px;bottom:10px;left:10px;gap:9px}.legend b{width:14px}#zoom{top:10px;right:10px;min-height:36px;padding:7px 11px;font-size:12px}.mapchoice{min-height:34px}.zoomed .first,.zoomed .second{right:9%}#toast{bottom:calc(90px + env(safe-area-inset-bottom))}}
+@media(max-width:385px){:root{--pad:13px}main{padding:14px 10px calc(110px + env(safe-area-inset-bottom))}.brand{font-size:13px;gap:5px}.date{font-size:12px;gap:4px}.brand i{height:26px;width:26px}.lead{font-size:13px}.choices{gap:4px}.choices button{font-size:13px}.choices button small{font-size:12px}.dock{padding:11px 12px calc(11px + env(safe-area-inset-bottom))}.dock strong{font-size:17px}.btn.primary{font-size:15px;padding:11px 13px}.dock small{font-size:12px}.rowkey h2{font-size:18px}.offers>.rowkey>span{font-size:11px}.btn{font-size:13.5px}.desc h4{font-size:16px}.desc p{font-size:13px}.tags{font-size:11px}.tags span{padding:4px 6px}.product{gap:11px;grid-template-columns:26vw 1fr}.actions{gap:6px}.copy .ic{width:15px;height:15px}}
+@media(max-width:345px){.brand i,.copy .ic,.offers>.rowkey .ic{display:none}.desc h4{font-size:15px}.btn.primary{font-size:14px;padding:10px}.choices button{font-size:12px}.tags{gap:4px}.mapchoice{min-height:31px}.setstop{font-size:13px}.other summary{font-size:14px}.dock strong{font-size:16px}}
+@media(min-width:820px) and (max-height:785px){.plan{position:static}}
+
+.jump{display:inline-flex;align-items:center;gap:2px;font-weight:770;letter-spacing:-.02em;text-decoration:none;position:relative;white-space:nowrap;margin-right:.2em}.jump .ic{width:1.04em;height:1.04em;stroke-width:2.5}.jump:before{content:'';position:absolute;inset:-9px 0}.jump:active{text-decoration:underline}
+@media (max-width:819px){.mapchoice:after{inset:-7px -2px}.method{font-size:12px}.lead{text-wrap:balance}}
+@media(max-width:365px){#zoom{min-height:33px;padding:6px 9px;top:8px;right:9px}.mapchoice.first{right:1.9%}.mapchoice.second{right:1.9%}.zoomed .mapchoice.first,.zoomed .mapchoice.second{right:9%}}
+</style>
+</head>
+<body>
+<main>
+ <header>
+  <div class="meta"><span class="brand"><i><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 3l3 3 3-3M9 21l3-3 3 3M3 10.5l4-1.1L6 5.3M3 13.5l4 1.1-1 4.1M21 10.5l-4-1.1 1-4.1M21 13.5l-4 1.1 1 4.1"/></svg></i> Gratis mobiele airco’s</span><span class="date"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M8 15h.5M12 15h.5M16 15h.5"/></svg> Vr 1 jan 2027</span></div>
+  <h1>Ohé en Laak <span><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span> Schiedam</h1>
+  <p class="lead"><a class="jump" href="#aanbod">2 advertenties <svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></a> Vraag eerst of ophalen op Nieuwjaarsdag kan.</p>
+ </header>
+ <div class="columns">
+  <section class="plan panel" aria-label="Routeplanner">
+   <div class="map" id="map">
+    <img src="kaart.webp" alt="Overzichtskaart van Ohé en Laak naar Schiedam" class="base" id="base" draggable="false" width="420" height="314">
+    <svg id="overlay" viewBox="0 0 420 314" aria-hidden="true"></svg>
+    <button class="mapchoice first" data-toggle="1" aria-label="Lierop in de route" aria-pressed="true"><span>1</span>Lierop</button>
+    <button class="mapchoice second" data-toggle="2" aria-label="Helmond in de route" aria-pressed="false"><span>2</span>Helmond</button>
+    <button id="zoom" aria-label="Zoom in op de ophaalplaatsen" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.4"/><path d="M16 16l5 5M7.5 10.5h6M10.5 7.5v6"/></svg><span>Inzoomen</span></button>
+    <div class="legend"><span><b></b>Rit</span><span id="directleg"><b></b>Direct</span></div>
+   </div>
+   <div class="planbody">
+    <div class="rowkey"><h2>Kies je route</h2><span id="extra">+13 km</span></div>
+    <div class="choices" role="group" aria-label="Route kiezen">
+     <button data-variant="0" aria-pressed="false">Direct<small>2 u 20</small></button>
+     <button data-variant="1" aria-pressed="true">Lierop<small>+18 min</small></button>
+     <button data-variant="2" aria-pressed="false">Helmond<small>+21 min</small></button>
+     <button data-variant="3" aria-pressed="false">Beide<small>+27 min</small></button>
+    </div>
+    <div class="routeinfo" aria-live="polite" aria-atomic="true">
+     <span><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M9 18h8a3 3 0 0 0 0-6H7a3 3 0 0 1 0-6h8"/></svg></span><div><strong id="roads">Via Lierop en Eindhoven</strong><p id="eta">Na ±46 min in Lierop.</p></div>
+    </div>
+    <div class="dock" id="dock">
+     <div><strong id="totals">2 u 38 · 192 km</strong><small id="navstatus">Lierop · plaatskern</small></div>
+     <a class="btn primary" target="_blank" rel="noopener noreferrer" id="maps" href="https://www.google.com/maps/dir/?api=1&amp;origin=Oh%C3%A9%20en%20Laak%2C%20Nederland&amp;destination=Schiedam%2C%20Nederland&amp;waypoints=Lierop%2C%20Nederland&amp;travelmode=driving"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 11l8 2 2 8z" fill="currentColor"/></svg> Google Maps</a>
+    </div>
+    <p class="method"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9h.01"/></svg><span>Rijtijd tussen plaatskernen, zonder files of ophaaltijd. Google Maps rekent opnieuw met je gekozen adressen.</span></p>
+   </div>
+  </section>
+  <section class="offers" id="aanbod" aria-label="Advertenties">
+   <div class="rowkey"><h2>Ophaalopties</h2><span><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Gecheckt 31 dec · 11:44</span></div>
+   <article id="lierop" class="offer panel chosen">
+    <div class="adhead">
+     <div><span class="num">1</span><h3>Lierop</h3></div>
+     <button class="setstop" data-toggle="1" aria-pressed="true" aria-label="Lierop opnemen in de route"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg> In route</button>
+    </div>
+    <div class="product">
+     <button class="photo" data-pics="0" aria-label="Bekijk de foto van de MOA uit Lierop"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/53486558-6a96-4fe8-86d9-cea62c76963d?rule=ecg_mp_eps$_85.jpg" alt="Witte mobiele airco van MOA" width="100" height="124"><span><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.4"/><path d="M16 16l5 5M7.5 10.5h6M10.5 7.5v6"/></svg></span></button>
+     <div class="desc"><div class="tags"><span class="price">Gratis</span> <span class="good">Eerste keus</span></div>
+      <h4>MOA mobiele airco</h4>
+      <p>Werkt volgens de aanbieder. Vraag of de afvoerslang en afstandsbediening erbij zitten.</p>
+      <small>Sinds 29 okt · Ophalen</small>
+     </div>
+    </div>
+    <div class="actions">
+     <a class="btn market" href="https://www.marktplaats.nl/v/witgoed-en-apparatuur/airco-s/m2459618344-mobiele-airco-moa-houd-het-hoofd-koel-deze-zomer" target="_blank" rel="noopener noreferrer">Marktplaats <svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+     <button class="btn copy" data-copy="0"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg> Bericht kopiëren</button>
+    </div>
+    <details class="appt"><summary><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Ophaaladres invullen</span><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+     <div class="form"><label for="addr1">Afgesproken adres in Lierop</label>
+      <input id="addr1" maxlength="190" placeholder="Straat en huisnummer" autocomplete="off" type="text" enterkeyhint="done">
+      <div class="addrBtns"><a class="directions" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 11l8 2 2 8z" fill="currentColor"/></svg> Vanaf hier naar Lierop</a><button type="button" class="clear">Wis</button></div>
+      <p>Alleen in dit tabblad. Google ontvangt het adres pas bij het openen van de route. De kaart hierboven blijft op plaatsniveau.</p>
+     </div>
+    </details>
+   </article>
+   <article id="helmond" class="offer panel">
+    <div class="adhead">
+     <div><span class="num">2</span><h3>Helmond</h3></div>
+     <button class="setstop" data-toggle="2" aria-pressed="false" aria-label="Helmond opnemen in de route"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M4 12h16"/></svg> Toevoegen</button>
+    </div>
+    <div class="product">
+     <button class="photo" data-pics="1" aria-label="Bekijk twee foto’s van de airco uit Helmond"><img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/96667e3b-bc9c-4beb-907f-0b5d48ae5848?rule=ecg_mp_eps$_85.jpg" alt="Grijze mobiele airco met afvoerslang" width="100" height="124"><span><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="14" height="15" rx="2"/><path d="M3 8v11a2 2 0 0 0 2 2h11M8 14l4-4 4 4 2-2 3 3M16.5 7h.1"/></svg> 2</span></button>
+     <div class="desc"><div class="tags"><span class="price">Gratis</span> <span class="bad"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m10.4 4.4-8 13.8A1.8 1.8 0 0 0 4 21h16a1.8 1.8 0 0 0 1.6-2.8l-8-13.8a1.8 1.8 0 0 0-3.2 0ZM12 10v4m0 3h.01"/></svg> Lekt water</span></div>
+      <h4>Mobiele airco · defect</h4>
+      <p>Lekt aan de onderkant. Werkt verder volgens de aanbieder. Slang te zien op de foto.</p>
+      <small>Sinds 22 dec · Ophalen</small>
+     </div>
+    </div>
+    <div class="actions">
+     <a class="btn market" href="https://www.marktplaats.nl/v/auto-onderdelen/airco-en-verwarming/m2479797067-airco-defect" target="_blank" rel="noopener noreferrer">Marktplaats <svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+     <button class="btn copy" data-copy="1"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg> Bericht kopiëren</button>
+    </div>
+    <details class="appt"><summary><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Ophaaladres invullen</span><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+     <div class="form"><label for="addr2">Afgesproken adres in Helmond</label>
+      <input id="addr2" maxlength="190" placeholder="Straat en huisnummer" autocomplete="off" type="text" enterkeyhint="done">
+      <div class="addrBtns"><a class="directions" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 11l8 2 2 8z" fill="currentColor"/></svg> Vanaf hier naar Helmond</a><button type="button" class="clear">Wis</button></div>
+      <p>Alleen in dit tabblad. Google ontvangt het adres pas bij het openen van de route. De kaart hierboven blijft op plaatsniveau.</p>
+     </div>
+    </details>
+   </article>
+   <p class="tip"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11a8.8 8.8 0 0 1-9 9 9.5 9.5 0 0 1-4-.8L3 21l1.5-4A9.2 9.2 0 0 1 3 12a9 9 0 0 1 18-1Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg><span><b>Zo werkt het:</b> kopieer het bericht en plak het in de Marktplaats-chat. De aanbieders hebben geen straatadres gepubliceerd.</span></p>
+   <details class="other panel"><summary><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 5v5h-5M4 19v-5h5M4.6 9a8 8 0 0 1 15-1l.4 2M4 14l.4 2a8 8 0 0 0 15-1"/></svg><span>Nieuw aanbod &amp; reserveringen</span><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div>
+     <p>Dit is een momentopname van 31 december 2026. Kijk voor vertrek of er iets bij is gekomen.</p>
+     <a href="https://www.marktplaats.nl/l/witgoed-en-apparatuur/airco-s/q/gratis/" target="_blank" rel="noopener noreferrer">Gratis in de rubriek Airco’s <svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+     <a href="https://www.marktplaats.nl/q/mobiele+airco+gratis/" target="_blank" rel="noopener noreferrer">Zoek ook buiten de rubriek <svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+     <p><b>Al gereserveerd, dus geen stops:</b></p>
+     <a href="https://link.marktplaats.nl/m2482365707" target="_blank" rel="noopener noreferrer">Venray · HE SNOW9000 <svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+     <a href="https://link.marktplaats.nl/m2482203705" target="_blank" rel="noopener noreferrer">Geleen · Argo Hope <svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+     <p>De apparaten in Oirschot en Goirle zijn een ventilatorkachel en een 5W-luchtkoeler, geen mobiele airco’s.</p>
+    </div>
+   </details>
+  </section>
+ </div>
+ <footer>Advertenties en foto’s via <a href="https://www.marktplaats.nl/" target="_blank" rel="noopener noreferrer">Marktplaats</a>. Rijtijden: <a href="https://project-osrm.org/" target="_blank" rel="noopener noreferrer">OSRM</a>.<br>Kaart: <a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a> · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap-bijdragers</a></footer>
+</main>
+<dialog id="gallery" aria-label="Advertentiefoto’s">
+ <div class="gbar"><b id="glabel"></b><button aria-label="Sluiten" class="close"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+ <div class="gimg"><img alt="" id="detail"></div>
+ <div class="gcontrols"><button id="prev" aria-label="Vorige foto"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button><span id="count"></span><button id="next" aria-label="Volgende foto"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div>
+</dialog>
+<dialog id="manual" aria-label="Bericht aan de aanbieder"><div class="gbar"><b>Bericht voor Marktplaats</b><button aria-label="Sluiten" class="close"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div><p>Houd de tekst ingedrukt en kies ‘Kopiëren’.</p><textarea id="message" rows="8" readonly></textarea></dialog>
+<div role="status" aria-live="polite" id="toast" hidden></div>
+<noscript>Schakel JavaScript in om de route te wijzigen. De Marktplaats-links werken ook zonder JavaScript.</noscript>
+<script>const trip={"routes":{"0":{"km":179,"minutes":140,"extraKm":0,"extraMinutes":0,"legs":[140]},"1":{"km":192,"minutes":158,"extraKm":13,"extraMinutes":18,"legs":[46,112]},"2":{"km":182,"minutes":161,"extraKm":3,"extraMinutes":21,"legs":[51,110]},"3":{"km":184,"minutes":167,"extraKm":6,"extraMinutes":27,"legs":[46,12,110]}},"maps":{"kaart":{"start":[337.9,283.3],"finish":[67.0,39.5],"stops":[[309.6,191.4],[306.0,172.7]],"paths":["M338.0,283.3 339.6,284.8 342.0,284.7 341.5,285.8 341.8,286.4 341.9,285.9 342.7,286.3 349.3,280.1 350.8,277.5 350.8,272.4 350.3,270.8 347.8,268.1 341.7,264.7 333.2,249.7 328.9,243.5 322.3,238.8 319.4,233.5 315.1,232.5 312.1,233.0 308.0,234.6 305.5,234.0 302.6,230.5 297.2,226.2 290.9,217.4 284.1,213.1 278.0,202.8 275.8,196.3 274.3,195.6 262.7,195.3 261.5,186.2 261.8,182.6 258.2,178.9 256.6,171.9 248.8,169.1 239.3,168.6 235.6,165.6 213.6,155.4 205.2,150.7 204.0,151.2 200.8,155.2 198.6,156.1 188.5,154.6 180.1,155.1 174.4,151.5 157.0,148.8 149.8,150.7 137.5,158.2 134.9,158.8 132.7,158.3 131.8,155.7 131.3,150.2 128.7,141.9 128.5,137.4 127.7,134.4 111.3,98.3 111.3,96.2 113.7,87.7 114.6,81.9 114.6,73.0 110.9,70.1 108.9,64.8 104.6,57.6 99.8,52.6 97.6,46.8 94.8,44.4 92.8,39.6 93.5,35.7 92.1,29.3 91.3,29.0 84.0,31.5 79.5,32.4 70.4,37.6 69.3,37.5 67.9,36.2 67.6,38.7 67.0,38.9 67.0,39.5","M338.0,283.3 339.6,284.8 342.0,284.7 341.5,285.8 341.8,286.4 341.9,285.9 342.7,286.3 350.1,278.9 350.8,277.5 350.7,271.8 347.9,268.1 341.7,264.7 333.2,249.7 328.8,243.3 322.7,239.1 321.4,237.5 319.7,231.6 319.8,228.7 321.2,227.2 323.1,227.0 320.3,201.0 314.2,194.1 313.2,190.9 313.0,191.8 310.7,190.7 309.6,191.4 310.7,190.7 313.1,191.8 313.0,189.9 303.9,190.0 295.1,191.3 285.1,195.6 263.1,195.6 262.4,194.9 262.2,192.7 261.8,182.6 258.2,178.9 256.8,172.0 248.8,169.1 239.3,168.6 235.6,165.6 213.6,155.4 205.3,150.8 204.1,151.1 200.7,155.3 198.6,156.1 188.5,154.6 180.1,155.1 174.4,151.5 157.0,148.8 149.8,150.7 137.5,158.2 134.9,158.8 132.9,158.5 132.1,157.2 131.4,150.7 128.7,142.1 128.5,137.3 127.7,134.2 119.4,115.2 115.3,108.0 111.3,98.3 111.3,96.2 113.7,87.7 114.6,81.9 114.6,73.0 110.9,70.1 108.9,64.8 104.6,57.6 99.8,52.6 97.6,46.8 94.8,44.4 92.8,39.6 93.5,35.7 92.1,29.3 91.3,29.0 84.0,31.5 79.5,32.4 70.4,37.6 69.3,37.5 67.9,36.2 67.6,38.7 67.0,38.9 67.0,39.5","M338.0,283.3 339.6,284.8 342.0,284.7 341.5,285.8 341.8,286.4 341.9,285.9 342.7,286.3 350.1,278.9 350.8,277.5 350.7,271.8 347.9,268.1 341.7,264.7 333.2,249.7 328.9,243.5 322.5,238.9 321.1,236.6 319.7,231.6 319.8,228.7 321.2,227.2 323.1,227.0 320.3,201.0 314.2,194.1 311.9,184.8 305.5,176.1 306.0,175.8 306.3,172.0 310.4,169.7 305.2,161.2 305.7,155.4 303.9,153.2 301.5,151.7 297.5,150.6 290.6,141.4 269.7,123.4 259.1,118.9 251.8,111.6 247.3,110.7 247.5,106.1 246.6,103.4 244.4,100.3 239.9,95.9 233.8,87.2 230.1,83.3 229.9,68.0 224.0,57.5 224.4,57.2 221.0,59.3 217.2,60.4 203.5,60.5 196.0,63.1 183.4,62.3 177.6,60.9 171.6,61.1 167.6,63.1 162.1,63.9 154.9,67.4 145.9,68.7 141.4,67.2 132.9,65.7 123.2,61.9 117.1,57.7 104.7,57.5 99.8,52.6 97.6,46.8 94.7,44.3 92.8,39.6 93.5,35.7 91.7,29.0 79.5,32.4 70.5,37.5 69.3,37.5 67.9,36.2 67.6,38.7 67.0,38.9 67.0,39.5","M338.0,283.3 339.6,284.8 342.0,284.7 341.5,285.8 341.8,286.4 341.9,285.9 342.7,286.3 350.1,278.9 350.8,277.5 350.7,271.8 347.9,268.1 341.7,264.7 333.2,249.7 328.9,243.5 322.5,238.9 321.1,236.6 319.7,231.6 319.8,228.7 321.2,227.2 323.1,227.0 320.3,201.0 314.2,194.1 313.2,190.9 313.0,191.8 310.7,190.7 309.6,191.4 310.1,188.5 312.4,186.9 311.7,184.5 305.5,176.1 306.0,175.8 306.3,172.0 310.4,169.7 305.2,161.2 305.7,155.4 303.9,153.2 301.5,151.7 297.5,150.6 290.6,141.4 269.7,123.4 259.1,118.9 251.8,111.6 247.3,110.7 247.5,106.1 246.6,103.4 244.4,100.3 239.9,95.9 233.8,87.2 230.1,83.3 229.9,68.0 224.0,57.5 224.4,57.2 221.0,59.3 217.2,60.4 203.5,60.5 196.0,63.1 183.4,62.3 177.6,60.9 171.6,61.1 167.6,63.1 162.1,63.9 154.9,67.4 145.9,68.7 141.4,67.2 132.9,65.7 123.2,61.9 117.1,57.7 104.7,57.5 99.8,52.6 97.6,46.8 94.7,44.3 92.8,39.6 93.5,35.7 91.7,29.0 79.5,32.4 70.5,37.5 69.3,37.5 67.9,36.2 67.6,38.7 67.0,38.9 67.0,39.5"]},"stops":{"start":[318.2,434.9],"finish":[-467.4,-271.8],"stops":[[236.0,168.4],[225.5,114.4]],"paths":["M318.3,434.9 320.2,437.7 323.1,439.4 327.2,440.0 330.0,439.0 328.4,442.2 330.1,443.1 329.5,443.9 329.9,442.5 331.9,443.7 340.0,434.8 351.1,425.6 355.6,418.0 355.7,403.3 354.0,398.6 346.9,390.8 333.3,384.4 329.0,381.1 323.9,370.7 304.5,337.5 296.6,327.1 292.1,319.5 288.3,315.7 272.9,305.8 270.6,302.7 266.9,294.0 264.4,290.7 260.2,288.5 252.0,287.7 243.2,289.0 231.4,293.8 226.1,292.9 224.2,292.0 219.8,287.8 215.8,281.7 200.2,269.4 195.9,262.1 181.8,244.0 162.1,231.3 144.5,201.5 139.9,185.4 138.0,182.6 133.6,180.8 118.4,180.2 102.5,180.9 100.1,179.8 99.2,177.7 96.7,153.3 97.4,143.0 95.7,140.2 89.9,136.0 87.2,132.1 85.3,125.6 84.1,114.2 82.5,111.9 59.8,104.0 35.7,103.1 32.2,102.3 29.3,100.6 24.4,95.5 21.6,93.7 -8.6,79.1 -42.4,64.0 -60.6,53.2 -66.6,50.6 -68.6,50.9 -70.0,51.9 -71.8,54.9 -79.3,63.7 -82.5,65.5 -85.9,66.0 -115.0,61.8 -139.4,63.2 -143.7,61.6 -152.0,54.7 -156.0,52.9 -181.2,49.9 -199.7,45.2 -206.2,45.1 -219.1,47.7 -227.3,50.5 -249.1,64.9 -262.9,72.3 -270.5,73.9 -274.7,73.7 -276.8,72.5 -278.0,70.9 -279.5,65.0 -280.0,55.6 -281.0,49.2 -284.4,39.7 -288.4,24.9 -288.9,11.9 -291.2,3.1 -315.3,-52.3 -327.3,-73.2 -330.2,-81.1 -334.7,-89.8 -338.9,-101.5 -339.0,-107.5 -331.9,-132.3 -329.2,-148.9 -329.0,-153.3 -330.0,-162.0 -329.4,-174.8 -331.6,-178.0 -337.1,-180.5 -340.0,-183.2 -345.9,-198.5 -358.4,-219.3 -362.3,-224.1 -372.2,-234.0 -375.2,-239.3 -378.7,-250.6 -380.7,-252.8 -385.3,-255.7 -386.8,-257.6 -392.6,-271.8 -392.6,-274.8 -390.7,-280.1 -390.5,-282.8 -394.5,-301.4 -395.5,-302.3 -397.0,-302.4 -405.1,-299.2 -414.3,-297.2 -418.0,-295.1 -431.1,-292.5 -437.0,-289.2 -441.9,-287.4 -457.5,-277.5 -460.8,-277.8 -464.9,-280.7 -464.7,-281.3 -464.3,-280.2 -465.5,-274.1 -467.4,-273.8 -467.4,-271.8","M318.3,434.9 320.2,437.7 323.1,439.4 327.2,440.0 330.0,439.0 328.4,442.2 330.1,443.1 329.5,443.9 329.9,442.5 332.0,443.7 340.0,434.8 350.7,426.1 353.5,422.3 355.6,418.0 355.3,401.5 353.7,398.2 347.2,391.0 333.3,384.4 329.0,381.1 323.9,370.7 304.5,337.5 296.6,327.1 291.7,318.9 288.3,315.7 274.1,306.8 270.3,302.1 267.3,294.1 268.7,293.4 265.3,285.2 266.2,283.1 265.5,281.0 265.6,276.8 269.8,272.3 275.1,271.8 267.2,196.4 265.3,192.6 249.3,176.4 246.6,167.1 246.1,166.9 246.0,169.7 243.9,169.5 241.7,167.3 239.2,166.4 238.3,166.5 237.7,167.9 236.2,167.8 236.0,168.4 236.2,167.8 237.7,167.9 238.3,166.5 239.2,166.4 241.7,167.3 243.9,169.5 246.4,169.6 246.0,164.2 241.4,164.9 219.5,164.3 193.9,168.2 188.4,170.0 172.0,178.9 165.2,180.7 136.2,180.8 118.4,180.2 101.3,180.6 99.4,178.5 98.6,172.3 96.7,153.1 97.4,143.0 95.7,140.2 89.9,136.0 87.2,132.1 85.3,125.6 84.1,114.2 82.9,112.2 59.8,104.0 35.7,103.1 32.2,102.3 29.3,100.6 24.4,95.5 21.6,93.7 -8.6,79.1 -42.4,64.0 -60.6,53.2 -66.4,50.7 -68.1,50.7 -69.8,51.6 -71.8,54.9 -79.6,63.9 -82.5,65.5 -85.9,66.0 -115.0,61.8 -139.4,63.2 -143.7,61.6 -152.0,54.7 -156.0,52.9 -181.2,49.9 -199.7,45.2 -206.2,45.1 -219.1,47.7 -227.3,50.5 -249.1,64.9 -262.9,72.3 -270.5,73.9 -274.5,73.7 -276.2,73.0 -277.6,71.6 -278.6,69.3 -279.7,63.7 -280.7,50.5 -288.3,25.4 -289.0,20.3 -289.0,11.6 -291.4,2.6 -315.3,-52.3 -327.3,-73.2 -330.2,-81.1 -334.7,-89.8 -338.9,-101.5 -339.0,-107.5 -331.9,-132.3 -329.2,-148.9 -329.0,-153.3 -330.0,-162.0 -329.4,-174.8 -331.6,-178.0 -337.1,-180.5 -340.0,-183.2 -345.9,-198.5 -358.4,-219.3 -362.3,-224.1 -372.2,-234.0 -375.2,-239.3 -378.7,-250.6 -380.7,-252.8 -385.3,-255.7 -386.8,-257.6 -392.6,-271.8 -392.6,-274.8 -390.7,-280.1 -390.5,-282.8 -394.5,-301.4 -395.5,-302.3 -397.0,-302.4 -405.1,-299.2 -414.3,-297.2 -418.0,-295.1 -431.1,-292.5 -437.0,-289.2 -441.9,-287.4 -457.5,-277.5 -460.8,-277.8 -464.9,-280.7 -464.7,-281.3 -464.3,-280.2 -465.5,-274.1 -467.4,-273.8 -467.4,-271.8","M318.3,434.9 320.2,437.7 323.1,439.4 327.2,440.0 330.0,439.0 328.4,442.2 330.1,443.1 329.5,443.9 329.9,442.5 332.0,443.7 340.0,434.8 350.7,426.1 353.5,422.3 355.6,418.0 355.3,401.5 353.7,398.2 347.2,391.0 333.3,384.4 329.0,381.1 323.9,370.7 304.5,337.5 296.6,327.1 292.1,319.5 288.3,315.7 273.4,306.3 270.9,303.3 269.3,299.7 267.3,294.1 268.7,293.4 265.3,285.2 266.2,283.1 265.5,281.0 265.6,276.8 269.8,272.3 275.1,271.8 267.2,196.4 265.3,192.6 249.3,176.4 246.5,166.8 242.7,149.4 224.2,124.3 225.7,123.4 225.8,119.7 225.1,117.3 226.4,112.4 228.1,112.7 229.2,110.5 230.5,110.9 233.2,108.1 238.5,105.5 236.9,103.6 233.8,96.7 223.4,80.9 223.1,78.2 224.8,64.1 219.5,57.8 212.5,53.3 208.3,51.8 202.7,51.3 200.9,50.4 180.9,23.7 136.0,-15.2 132.1,-19.3 120.4,-28.5 114.2,-31.7 89.7,-41.6 85.4,-45.3 68.4,-62.8 66.1,-63.6 61.8,-63.7 55.4,-65.4 55.6,-67.1 54.7,-69.4 56.1,-75.6 56.1,-78.9 55.2,-82.9 53.4,-86.6 47.1,-95.7 34.0,-108.3 16.3,-133.7 13.4,-137.1 8.0,-141.3 5.6,-145.0 4.8,-148.2 4.3,-156.1 5.0,-175.6 5.9,-181.1 5.0,-189.1 -0.4,-200.0 -12.0,-219.7 -11.9,-220.6 -11.0,-220.6 -11.1,-219.6 -20.9,-214.5 -31.8,-211.4 -42.7,-211.6 -59.3,-210.4 -71.6,-211.0 -75.8,-210.1 -88.9,-204.7 -93.3,-203.6 -111.3,-203.6 -129.7,-205.7 -135.7,-207.0 -140.2,-208.8 -146.6,-210.0 -164.0,-209.4 -167.5,-208.3 -175.7,-203.4 -183.8,-203.1 -191.7,-201.2 -200.0,-197.8 -212.5,-191.1 -223.6,-189.9 -230.5,-187.7 -238.4,-187.3 -251.5,-191.5 -276.2,-195.9 -304.3,-207.0 -312.7,-212.4 -319.1,-217.9 -321.9,-219.2 -325.4,-219.6 -348.8,-218.6 -355.9,-218.7 -358.0,-219.7 -372.2,-234.0 -375.2,-239.3 -378.7,-250.6 -380.7,-252.8 -385.3,-255.7 -386.9,-257.9 -392.6,-271.8 -392.6,-274.8 -390.7,-280.1 -390.5,-282.8 -394.3,-301.0 -395.7,-302.4 -397.2,-302.4 -405.7,-299.0 -414.3,-297.2 -418.0,-295.1 -431.2,-292.5 -437.0,-289.2 -441.9,-287.4 -457.2,-277.6 -460.8,-277.8 -464.9,-280.7 -464.7,-281.3 -464.3,-280.2 -465.5,-274.1 -467.4,-273.8 -467.4,-271.8","M318.3,434.9 320.2,437.7 323.1,439.4 327.2,440.0 330.0,439.0 328.4,442.2 330.1,443.1 329.5,443.9 329.9,442.5 332.0,443.7 340.0,434.8 350.7,426.1 353.5,422.3 355.6,418.0 355.3,401.5 353.7,398.2 347.2,391.0 333.3,384.4 329.0,381.1 323.9,370.7 304.5,337.5 296.6,327.1 292.1,319.5 288.3,315.7 273.4,306.3 270.9,303.3 269.3,299.7 267.3,294.1 268.7,293.4 265.3,285.2 266.2,283.1 265.5,281.0 265.6,276.8 269.8,272.3 275.1,271.8 267.2,196.4 265.3,192.6 249.3,176.4 246.6,167.1 246.1,166.9 246.0,169.7 243.9,169.5 241.7,167.3 239.2,166.4 238.3,166.5 237.7,167.9 236.2,167.8 236.0,168.4 236.2,167.8 237.2,167.9 238.0,162.3 237.5,160.0 239.7,159.4 240.2,157.7 242.2,155.9 244.2,155.5 242.2,148.6 224.2,124.3 225.7,123.4 225.8,119.7 225.1,117.3 226.4,112.4 228.1,112.7 229.2,110.5 230.5,110.9 233.2,108.1 238.5,105.5 236.9,103.6 233.8,96.7 223.4,80.9 223.1,78.2 224.8,64.1 219.5,57.8 212.5,53.3 208.3,51.8 202.7,51.3 200.9,50.4 180.9,23.7 136.0,-15.2 132.1,-19.3 120.4,-28.5 114.2,-31.7 89.7,-41.6 85.4,-45.3 68.4,-62.8 66.1,-63.6 61.8,-63.7 55.4,-65.4 55.6,-67.1 54.7,-69.4 56.1,-75.6 56.1,-78.9 55.2,-82.9 53.4,-86.6 47.1,-95.7 34.0,-108.3 16.3,-133.7 13.4,-137.1 8.0,-141.3 5.6,-145.0 4.8,-148.2 4.3,-156.1 5.0,-175.6 5.9,-181.1 5.0,-189.1 -0.4,-200.0 -12.0,-219.7 -11.9,-220.6 -11.0,-220.6 -11.1,-219.6 -20.9,-214.5 -31.8,-211.4 -42.7,-211.6 -59.3,-210.4 -71.6,-211.0 -75.8,-210.1 -88.9,-204.7 -93.3,-203.6 -111.3,-203.6 -129.7,-205.7 -135.7,-207.0 -140.2,-208.8 -146.6,-210.0 -164.0,-209.4 -167.5,-208.3 -175.7,-203.4 -183.8,-203.1 -191.7,-201.2 -200.0,-197.8 -212.5,-191.1 -223.6,-189.9 -230.5,-187.7 -238.4,-187.3 -251.5,-191.5 -276.2,-195.9 -304.3,-207.0 -312.7,-212.4 -319.1,-217.9 -321.9,-219.2 -325.4,-219.6 -348.8,-218.6 -355.9,-218.7 -358.0,-219.7 -372.2,-234.0 -375.2,-239.3 -378.7,-250.6 -380.7,-252.8 -385.3,-255.7 -386.9,-257.9 -392.6,-271.8 -392.6,-274.8 -390.7,-280.1 -390.5,-282.8 -394.3,-301.0 -395.7,-302.4 -397.2,-302.4 -405.7,-299.0 -414.3,-297.2 -418.0,-295.1 -431.2,-292.5 -437.0,-289.2 -441.9,-287.4 -457.2,-277.6 -460.8,-277.8 -464.9,-280.7 -464.7,-281.3 -464.3,-280.2 -465.5,-274.1 -467.4,-273.8 -467.4,-271.8"]}},"images":[["https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/53486558-6a96-4fe8-86d9-cea62c76963d?rule=ecg_mp_eps$_85.jpg"],["https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/96667e3b-bc9c-4beb-907f-0b5d48ae5848?rule=ecg_mp_eps$_85.jpg","https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5c001f79-2f7a-47de-9162-6bbefc8f05ec?rule=ecg_mp_eps$_85.jpg"]]};
+'use strict';
+const $=q=>document.querySelector(q), $$=q=>[...document.querySelectorAll(q)];
+const names=['Lierop','Helmond'], ads=$$('.offer'), fields=$$('.form input');
+const store={
+ get(key,fallback=''){try{return sessionStorage.getItem('aircorit1.'+key)??fallback}catch{return fallback}},
+ put(key,x){try{sessionStorage.setItem('aircorit1.'+key,x)}catch{}}
+};
+let variant=Number(store.get('route','1')), zoom=false;
+if(![0,1,2,3].includes(variant))variant=1;
+const chosen=i=>Boolean(variant & (1<<i));
+const flags=['Rechtstreeks','Via Lierop','Via Helmond','Via beide'];
+const outlines=[
+ ['Via Eindhoven, Tilburg en Breda','A2 · A58 · A16 · A20'],
+ ['Via Lierop en Eindhoven','Na ±46 min in Lierop, dan via de A67 en A58.'],
+ ['Via Helmond en Den Bosch','Na ±51 min in Helmond, dan via de N279, A2 en A15.'],
+ ['Eerst Lierop, dan Helmond','±46 min naar Lierop, nog ±12 min naar Helmond. Verder via Den Bosch en de A15.']
+];
+const messages=[
+ 'Hoi! Is de gratis MOA-airco in Lierop nog beschikbaar? Ik ben vrijdag 1 januari in de buurt. Zou ik hem die dag kunnen ophalen? Koelt hij nog goed en zitten de afvoerslang en afstandsbediening erbij? Zo ja, welk tijdstip en adres komen uit? Alvast bedankt!',
+ 'Hoi! Is de gratis mobiele airco in Helmond nog beschikbaar? Ik heb gelezen dat hij water lekt. Koelt hij nog goed, hoeveel lekt hij en zit de slang erbij? Zou ik hem vrijdag 1 januari kunnen ophalen? Zo ja, welk tijdstip en adres komen uit? Alvast bedankt!'
+];
+function svgMap(){
+ const m=trip.maps[zoom?'stops':'kaart'], active=m.paths[variant];
+ const city=(x,y,n,anchor='middle',type='')=>`<text class="place ${type}" x="${x}" y="${y}" text-anchor="${anchor}">${n}</text>`;
+ const road=(x,y,n)=>`<g transform="translate(${x} ${y})"><rect x="-${n.length*3.1+4}" y="-7.5" width="${n.length*6.2+8}" height="15" rx="4" stroke="white" stroke-width="1.3" fill="${n[0]==='N'?'#926020':'#5e7586'}"/><text class="road" text-anchor="middle" y="3.5">${n}</text></g>`;
+ const pin=(x,y,c,r=5.8)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="#fff" stroke-width="2.3"/>`;
+ const path=(p,c,w,attrs='')=>`<path class="route" d="${p}" stroke="${c}" stroke-width="${w}" ${attrs}/>`;
+ const goal=(x,y)=>pin(x,y,'#0e2930',9)+`<rect x="${x-3.1}" y="${y-3.1}" width="6.2" height="6.2" rx="1" fill="white"/>`;
+ let s='';
+ if(variant>0)s+=path(m.paths[0],'#fff',5.7)+path(m.paths[0],'#81909d',3.3,'stroke-dasharray="5,5"');
+ s+=path(active,'#fff',8.4)+path(active,'#00675d',5.1);
+ if(!zoom){
+  s+=city(67,21,'Schiedam','middle','end')+goal(...m.finish)+pin(...m.start,'#0e2930',9)+`<circle cx="338" cy="283.3" r="3.8" fill="white"/>`+city(322,288,'Ohé en Laak','end','end');
+  s+=city(101,83,'Dordrecht','end')+city(143,132,'Breda')+city(191,139,'Tilburg')+city(249,202,'Eindhoven','end')+city(234,117,'Den Bosch','end')+city(363,79,'Nijmegen')+city(107,29,'Rotterdam','start')+city(303,250,'Weert','end')+city(78,251,'Antwerpen');
+  s+=`<text x="162" y="229" class="country" text-anchor="middle">BELGIË</text>`;
+  if(variant<2){s+=road(117,111,'A16')+road(220,158,'A58')+road(339,259,'A2')}
+  else{s+=road(174,62,'A15')+road(230,81,'A2')+road(277,130,'N279')}
+ }else{
+  s+=city(111,153,'Eindhoven','start')+city(42,83,'Oirschot')+city(257,225,'Someren','end')+city(289,292,'Nederweert','start')+city(110,228,'Valkenswaard')+city(41,177,'Veldhoven')+city(195,149,'Mierlo')+city(368,119,'Deurne')+city(126,82,'Son')+city(228,47,'Beek en Donk','start');
+  s+=road(47,103,'A58')+road(166,234,'A2')+road(194,168,'A67')+road(268,252,'N266')+road(203,51,'N279');
+ }
+ m.stops.forEach(([x,y],i)=>{
+  const c=chosen(i)?'#00675d':'#102a31';
+  const to=zoom?(i?'289,90':'297,188'):(i?'355,140':'362,214');
+  const line=`M${x},${y} L${to}`;
+  s+=path(line,'#fff',4)+path(line,c,2)+pin(x,y,c,6.6);
+ });
+ $('#overlay').innerHTML=s;
+ $('#directleg').hidden=!variant;
+}
+function mapsUrl(origin,destination,waypoints=[]){
+ const url=new URL('https://www.google.com/maps/dir/');
+ url.searchParams.set('api','1');
+ if(origin)url.searchParams.set('origin',origin);
+ url.searchParams.set('destination',destination);
+ if(waypoints.length)url.searchParams.set('waypoints',waypoints.join('|'));
+ url.searchParams.set('travelmode','driving');return url.href;
+}
+const address=i=>fields[i].value.replace(/[|\n\r]/g,' ').trim();
+function target(i){
+ const a=address(i);
+ if(!a)return names[i]+', Nederland';
+ return a+(!a.toLowerCase().includes(names[i].toLowerCase())?', '+names[i]:'')+(!/nederland|netherlands/i.test(a)?', Nederland':'');
+}
+function navigation(){
+ const waypoints=[];let count=0;
+ ads.forEach((card,i)=>{
+  const has=!!address(i), value=target(i);
+  if(chosen(i)){waypoints.push(value);count+=Number(has)}
+  card.querySelector('.directions').href=mapsUrl('',value);
+  card.querySelector('.directions').lastChild.textContent=has?' Vanaf hier naar dit adres':' Vanaf hier naar '+names[i];
+  card.querySelector('.clear').disabled=!fields[i].value;
+  card.querySelector('summary span').textContent=has?'Ophaaladres wijzigen':'Ophaaladres invullen';
+ });
+ $('#maps').href=mapsUrl('Ohé en Laak, Nederland','Schiedam, Nederland',waypoints);
+ let label=variant===0?'Rechtstreeks':variant===3?['Beide · plaatskernen','Beide · 1 adres ingevuld','Beide · 2 adressen'][count]:names[variant-1]+' · '+(count?'ophaaladres':'plaatskern');
+ $('#navstatus').textContent=label;
+ $('#maps').setAttribute('aria-label','Open in Google Maps: '+label);
+}
+function render(){
+ const r=trip.routes[variant];
+ $$('.choices button').forEach((el,k)=>{
+  el.setAttribute('aria-pressed',String(variant===k));
+  el.querySelector('small').textContent=k?'+'+trip.routes[k].extraMinutes+' min':'2 u 20';
+ });
+ $$('.mapchoice').forEach((el,i)=>el.setAttribute('aria-pressed',chosen(i)));
+ ads.forEach((card,i)=>{
+  const yes=chosen(i), b=card.querySelector('.setstop');
+  card.classList.toggle('chosen',yes);b.setAttribute('aria-pressed',yes);
+  b.innerHTML=yes?'<svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg> In route':'<svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M4 12h16"/></svg> Toevoegen';
+ });
+ $('#roads').textContent=outlines[variant][0];$('#eta').textContent=outlines[variant][1];
+ $('#totals').textContent=`${Math.floor(r.minutes/60)} u ${String(r.minutes%60).padStart(2,'0')} · ${r.km} km`;
+ $('#extra').textContent=variant?'+'+r.extraKm+' km · +'+r.extraMinutes+' min':'Geen omweg';
+ svgMap();navigation();store.put('route',String(variant));
+}
+function notify(msg){
+ const el=$('#toast');el.hidden=false;el.textContent=msg;clearTimeout(notify.timeout);
+ notify.timeout=setTimeout(()=>el.hidden=true,3200);
+}
+$$('[data-variant]').forEach(el=>el.addEventListener('click',()=>{variant=Number(el.dataset.variant);render()}));
+$$('[data-toggle]').forEach(el=>el.addEventListener('click',()=>{
+ variant=variant^Number(el.dataset.toggle);render();
+ if(el.classList.contains('setstop'))notify(flags[variant]+(variant?' · +'+trip.routes[variant].extraMinutes+' min':' · geen omweg'));
+}));
+$('#map').addEventListener('click',e=>{
+ if(e.target!==e.currentTarget)return;
+ const b=e.currentTarget.getBoundingClientRect();
+ const d=trip.maps[zoom?'stops':'kaart'].stops.map(([x,y])=>Math.hypot(e.clientX-b.left-x*b.width/420,e.clientY-b.top-y*b.height/314));
+ if(Math.min(...d)<=19)$$('.mapchoice')[d[0]<d[1]?0:1].click();
+});
+$('#zoom').addEventListener('click',()=>{
+ zoom=!zoom;$('#base').src=zoom?'stops.webp':'kaart.webp';$('#base').alt=zoom?'Ingezoomd op Lierop en Helmond':'Overzichtskaart van Ohé en Laak naar Schiedam';
+ $('#map').classList.toggle('zoomed',zoom);$('#zoom').setAttribute('aria-pressed',zoom);
+ $('#zoom').setAttribute('aria-label',zoom?'Toon de hele rit':'Zoom in op de ophaalplaatsen');
+ $('#zoom').innerHTML=zoom?'<svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span>Hele rit</span>':'<svg aria-hidden="true" viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.4"/><path d="M16 16l5 5M7.5 10.5h6M10.5 7.5v6"/></svg><span>Inzoomen</span>';svgMap();
+});
+fields.forEach((field,i)=>{
+ field.value=store.get(field.id);
+ field.addEventListener('input',()=>{
+  store.put(field.id,field.value);
+  if(address(i)&&!chosen(i)){variant|=1<<i;render();notify(names[i]+' is toegevoegd aan je route.')}else navigation();
+ });
+ field.addEventListener('keydown',e=>{if(e.key==='Enter')field.blur()});
+ ads[i].querySelector('.clear').addEventListener('click',()=>{field.value='';store.put(field.id,'');navigation();field.focus()});
+});
+$$('[data-copy]').forEach((el,i)=>el.addEventListener('click',async()=>{
+ try{
+  await navigator.clipboard.writeText(messages[i]);
+  notify('Bericht voor '+names[i]+' gekopieerd. Plak het in de Marktplaats-chat.');
+ }catch{
+  $('#message').value=messages[i];$('#manual').showModal();$('#message').focus();$('#message').select();
+ }
+}));
+const gallery=$('#gallery');let ad=0,pos=0,start=null;
+function showPhoto(dir){
+ const list=trip.images[ad];pos=(pos+dir+list.length)%list.length;
+ $('#glabel').textContent=(ad?'Helmond · lekkende airco':'Lierop · MOA');
+ $('#detail').alt=ads[ad].querySelector('.photo img').alt+' · foto '+(pos+1);
+ $('#detail').src=list[pos];$('.gcontrols').hidden=list.length<2;
+ $('#count').textContent=(pos+1)+' / '+list.length;
+}
+$$('.photo').forEach((el,i)=>{
+ const thumb=el.querySelector('img');
+ const fallback=()=>{el.classList.add('failed');el.setAttribute('aria-label','Bekijk de foto op Marktplaats')};
+ thumb.addEventListener('error',fallback);if(thumb.complete&&!thumb.naturalWidth)fallback();
+ el.addEventListener('click',()=>{
+  if(el.classList.contains('failed')){ads[i].querySelector('.market').click();return}
+  ad=i;pos=0;showPhoto(0);gallery.showModal();
+ });
+});
+$('#prev').addEventListener('click',()=>showPhoto(-1));$('#next').addEventListener('click',()=>showPhoto(1));
+$('#detail').addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
+$('#detail').addEventListener('touchend',e=>{if(start!==null){const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>45)showPhoto(dx>0?-1:1)}start=null},{passive:true});
+gallery.addEventListener('keydown',e=>{if(e.key==='ArrowRight')showPhoto(1);if(e.key==='ArrowLeft')showPhoto(-1)});
+$$('dialog').forEach(d=>{d.querySelector('.close').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()})});
+render();
+</script>
+</body></html>
